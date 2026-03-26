@@ -11,7 +11,7 @@ Competition submission for SOČ 2026 - Responsivity Correction Analysis
 - `camera_responsivity_red_channel.csv` - Red channel camera responsivity correction data
 - `camera_responsivity_green_channel.csv` - Green channel camera responsivity correction data
 - `camera_responsivity_blue_channel.csv` - Blue channel camera responsivity correction data
-- `mini wawelenghts fast spec responsivity.txt` - Mini spectrometer responsivity data
+- `mini wawelenghts fast spec responsivity.txt` - Fast spectrometer responsivity data (all responsivities for mini spectrometer wavelenghts)
 
 ### Code Dependencies
 - `golem_data_loader/` - Python module for loading GOLEM tokamak data
